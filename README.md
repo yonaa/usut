@@ -18,6 +18,7 @@ Setiap kasus selalu punya satu tombol langkah berikutnya. Setiap tindakan masuk 
 | Kasus | Sudah sampai mana, dan apa langkah berikutnya? |
 | Pencarian | Apa saja catatan tentang pemasok ini, dan mana yang janggal? |
 | Laporan | Apa yang terbukti, apa yang belum diperiksa, dan apa sarannya? |
+| Penyusun visual | Bagian dan bukti mana yang masuk laporan, dan bagaimana susunannya? |
 | Pemasok | Apa yang kita tahu tentang mereka, dan siapa yang terhubung? |
 | Sumber data | Sumber mana yang menyala, dan berapa biayanya? |
 | Paket pencarian | Sumber mana yang dibuka untuk pertanyaan apa? |
