@@ -1,0 +1,8 @@
+/* TB density. Comfort = base.css as is. Compact = html.compact, only set for mouse users on wide screens (see app.js). */
+.compact body{font-size:14px;line-height:1.4}
+.compact .btn,.compact .ghost,.compact .dd,.compact .field input,.compact .tabs button{min-height:36px}
+.compact .ghost{width:36px;height:36px}.compact .btn{padding:0 12px}
+.compact .field input{font-size:14px}
+.compact .btn.sm,.compact .chip,.compact .sg button,.compact #nav a,.compact .pop button{min-height:32px}
+.compact #top{padding:6px 20px}.compact #view{padding:12px 20px 14px;gap:10px}
+.compact .tbl td{padding:0 10px;height:36px}.compact .tbl th{padding:6px 10px}
