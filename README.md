@@ -4,6 +4,8 @@ Periksa pemasok dan aduan, dari pencarian sampai keputusan. Demo untuk holding f
 
 Semua perusahaan, orang, alamat, dan nomor di sini rekaan. Yang Anda ubah hanya tersimpan di browser Anda.
 
+Tersedia dalam bahasa Indonesia dan Inggris (tombol EN / ID di bilah atas). Aplikasinya ditulis dalam bahasa Indonesia; terjemahannya ada di `src/en.js`.
+
 ## Alurnya
 
     kasus  ->  pencarian  ->  bukti  ->  nilai tanda  ->  laporan  ->  keputusan
@@ -39,6 +41,6 @@ Setiap kasus selalu punya satu tombol langkah berikutnya. Setiap tindakan masuk 
 
 ## Membangun dan menguji
 
-`./build.sh` menggabungkan `src/` menjadi satu `demo/index.html`. `JSDOM_PATH=<folder jsdom> node smoke.js` menjalankan pemeriksaan; tambahkan `halaman` atau `alur` untuk separuhnya.
+`./build.sh` menggabungkan `src/` menjadi satu `demo/index.html`. `JSDOM_PATH=<folder jsdom> node smoke.js` menjalankan pemeriksaan; tambahkan `halaman`, `alur`, atau `inggris` untuk sebagian saja.
 
 Huruf: Libre Franklin, SIL Open Font License.
